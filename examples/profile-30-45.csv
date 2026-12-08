@@ -1,0 +1,5 @@
+borehole_id,x_m,y_m,collar_z_m,from_depth_m,to_depth_m,unit,source,crs,vertical_datum
+V30-45,300030,5950045,33,0.0,14,Glaciofluvial sand (upper),MODEL INTERPRETATION (not measured) · Studio grid dc6f328291dc24a0a2e40a5d792347d5e3a9f47457b0c65d83cb1c81803bfc5e,EPSG:25833,Synthetic local elevation datum
+V30-45,300030,5950045,33,14,36,Glacial till,MODEL INTERPRETATION (not measured) · Studio grid dc6f328291dc24a0a2e40a5d792347d5e3a9f47457b0c65d83cb1c81803bfc5e,EPSG:25833,Synthetic local elevation datum
+V30-45,300030,5950045,33,36,60,Glaciofluvial sand (lower),MODEL INTERPRETATION (not measured) · Studio grid dc6f328291dc24a0a2e40a5d792347d5e3a9f47457b0c65d83cb1c81803bfc5e,EPSG:25833,Synthetic local elevation datum
+V30-45,300030,5950045,33,60,95,Soft clayey marl (illustrative bedrock),MODEL INTERPRETATION (not measured) · Studio grid dc6f328291dc24a0a2e40a5d792347d5e3a9f47457b0c65d83cb1c81803bfc5e,EPSG:25833,Synthetic local elevation datum

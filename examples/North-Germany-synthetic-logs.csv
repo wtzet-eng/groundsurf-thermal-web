@@ -1,0 +1,21 @@
+borehole_id,x_m,y_m,collar_z_m,from_depth_m,to_depth_m,unit,source,crs,vertical_datum
+A,300000,5950000,35,0,16,Glaciofluvial sand (upper),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+A,300000,5950000,35,16,42,Glacial till,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+A,300000,5950000,35,42,62,Glaciofluvial sand (lower),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+A,300000,5950000,35,62,100,Soft clayey marl (illustrative bedrock),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+B,300060,5950000,35,0,22,Glaciofluvial sand (upper),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+B,300060,5950000,35,22,44,Glacial till,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+B,300060,5950000,35,44,66,Glaciofluvial sand (lower),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+B,300060,5950000,35,66,100,Soft clayey marl (illustrative bedrock),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+C,300060,5950060,35,0,18,Glaciofluvial sand (upper),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+C,300060,5950060,35,18,38,Glacial till,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+C,300060,5950060,35,38,64,Glaciofluvial sand (lower),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+C,300060,5950060,35,64,100,Soft clayey marl (illustrative bedrock),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+D,300000,5950060,35,0,12,Glaciofluvial sand (upper),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+D,300000,5950060,35,12,34,Glacial till,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+D,300000,5950060,35,34,58,Glaciofluvial sand (lower),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+D,300000,5950060,35,58,100,Soft clayey marl (illustrative bedrock),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+E,300030,5950030,35,0,18,Glaciofluvial sand (upper),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+E,300030,5950030,35,18,40,Glacial till,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+E,300030,5950030,35,40,64,Glaciofluvial sand (lower),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+E,300030,5950030,35,64,100,Soft clayey marl (illustrative bedrock),Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum

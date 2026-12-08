@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "coordinateSystem": "EPSG:25833",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "role": "boundary",
+        "source": "Synthetic illustrative siting constraint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              300010,
+              5950010
+            ],
+            [
+              300050,
+              5950010
+            ],
+            [
+              300050,
+              5950050
+            ],
+            [
+              300010,
+              5950050
+            ],
+            [
+              300010,
+              5950010
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "role": "exclusion",
+        "source": "Synthetic illustrative siting constraint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              300028,
+              5950028
+            ],
+            [
+              300038,
+              5950028
+            ],
+            [
+              300038,
+              5950040
+            ],
+            [
+              300028,
+              5950040
+            ],
+            [
+              300028,
+              5950028
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

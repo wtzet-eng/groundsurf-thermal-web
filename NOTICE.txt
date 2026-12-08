@@ -1,0 +1,18 @@
+GroundSurf Thermal — D3.1 browser research preview
+Scientific baseline: 0e0b7d35333b2a462709f6729566a3077c18e500
+For teaching, research and preliminary assessment; not an engineering design,
+safety, regulatory or investment decision. No account or external computation.
+Files are read in the browser; project data are not sent to a solver.
+New finite-line-source and numerical reservoir runs require the separate local
+engine (not included here). The examples include precomputed results. Coupled
+saline numerical simulation is disabled. Local field review is not a geological
+3D overlay. Use original measurements and independent professional validation.
+Copyright in GroundSurf remains with its respective owner. This browser preview
+is not an open-source licence grant. No external solver binaries are bundled.
+The material-property reference is Andújar Márquez et al. (2016),
+https://doi.org/10.3390/en13164273 (line-source method reference) and
+https://doi.org/10.3390/s16030306 (material table, CC BY 4.0).
+The liquid property table contains calculated density, enthalpy and viscosity
+values from pyswEOS 0.2.8; no swEOS binary or source library is distributed.
+Numerical examples were calculated using pygfunction 2.3.1 and FiPy 4.0.3 /
+SciPy. Independently installed software retains its own licence terms.

@@ -1,0 +1,6 @@
+borehole_id,x_m,y_m,collar_z_m,from_depth_m,to_depth_m,unit,source,crs,vertical_datum
+A,300000,5950000,-1975,0,50,Synthetic homogeneous sandstone,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+B,303000,5950000,-1975,0,50,Synthetic homogeneous sandstone,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+C,303000,5952400,-1975,0,50,Synthetic homogeneous sandstone,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+D,300000,5952400,-1975,0,50,Synthetic homogeneous sandstone,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum
+E,301500,5951200,-1975,0,50,Synthetic homogeneous sandstone,Synthetic teaching logs - not site observations,EPSG:25833,Synthetic local elevation datum

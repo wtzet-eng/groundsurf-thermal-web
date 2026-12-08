@@ -1,0 +1,3 @@
+89aec56db803be318cc8bf90b121dd714de349aff82cc3a5240999202695ceb3  closed-loop-teaching-example.zip
+4f23ebf489e7903f3f3d270ab57f698d63866b954007ed2aa7e2c6a6a855d8d8  groundsurf-thermal-browser-d31.zip
+fd1da89584025c3ffaebd84ab286e45109678b70da9d903882defcbe5e01fe2e  open-loop-teaching-example.zip
