@@ -7,7 +7,7 @@ const P=typeof module!=='undefined'?require('./spatial'):root.Spatial;
 const Site=typeof module!=='undefined'?require('./site-link'):root.SiteLink;
 function n(x,min,max,integer=false){if(typeof x!=='number'||!Number.isFinite(x)||x<min||x>max||(integer&&!Number.isInteger(x)))throw Error('input');return x;}
 function request(p){
- if(!p||p.schema!=='groundsurf.thermal.fls-request.v1'||p.approved!==true||p.evidence?.sharedGroundAssumption!==true||typeof p.site!=='string'||p.site.length>200||!['INT','DE','PL'].includes(p.jurisdiction))throw Error('review');
+ if(!p||p.schema!=='groundsurf.thermal.fls-request.v1'||p.approved!==true||p.evidence?.sharedGroundAssumption!==true||typeof p.site!=='string'||p.site.length>200||!(typeof module!=='undefined'?require('./profiles'):root.Rules).known(p.jurisdiction))throw Error('review');
  const g=p.ground,limits={depth:[30,200],drilledDepth:[30,250],burialDepthM:[0,20],k:[.2,8],c:[.5,5],radius:[.04,.2],rb:[.02,.5],t0:[-5,35]};
  const ground=Object.fromEntries(Object.entries(limits).map(([k,v])=>[k,n(g[k],...v)]));
  if(ground.depth+ground.burialDepthM>ground.drilledDepth+1e-9)throw Error('burial');

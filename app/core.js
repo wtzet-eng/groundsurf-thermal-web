@@ -12,6 +12,6 @@ function calculate(p){
  const groundResistance=e1(1/(4*fo))/(4*Math.PI*k);
  return {groundKW,electricKW:power/cop,q,alpha,groundResistance,fluidMean:t0-q*(groundResistance+rb),energyKWh:groundKW*days*24,method:'isolated-ils-pulse-v1',status:'screening-only'};
 }
-function validateProject(p){if(!p||p.schema!=='groundsurf.thermal.project.v1'||!['INT','DE','PL'].includes(p.jurisdiction)||typeof p.site!=='string'||p.site.length>200||!p.inputs)throw Error('project');calculate(p.inputs);return {schema:p.schema,site:p.site,jurisdiction:p.jurisdiction,inputs:Object.fromEntries(['depth','drilledDepth','k','c','radius','rb','t0','power','cop','days'].map(k=>[k,p.inputs[k]])),evidence:'user-entered-unverified'};}
+function validateProject(p){if(!p||p.schema!=='groundsurf.thermal.project.v1'||!(typeof module!=='undefined'?require('./profiles'):root.Rules).known(p.jurisdiction)||typeof p.site!=='string'||p.site.length>200||!p.inputs)throw Error('project');calculate(p.inputs);return {schema:p.schema,site:p.site,jurisdiction:p.jurisdiction,inputs:Object.fromEntries(['depth','drilledDepth','k','c','radius','rb','t0','power','cop','days'].map(k=>[k,p.inputs[k]])),evidence:'user-entered-unverified'};}
 const api={calculate,e1,validateProject};if(typeof module!=='undefined')module.exports=api;else root.Thermal=api;
 })(globalThis);

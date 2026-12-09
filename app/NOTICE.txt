@@ -1,5 +1,6 @@
-GroundSurf Thermal — D3.1 browser research preview
+GroundSurf Thermal — D3.1 / J1 browser research preview
 Scientific baseline: 0e0b7d35333b2a462709f6729566a3077c18e500
+Jurisdiction update: 748e67eaf9b7a0f50dd67b5b9b5695badfca7ebe
 For teaching, research and preliminary assessment; not an engineering design,
 safety, regulatory or investment decision. No account or external computation.
 Files are read in the browser; project data are not sent to a solver.
@@ -16,3 +17,5 @@ The liquid property table contains calculated density, enthalpy and viscosity
 values from pyswEOS 0.2.8; no swEOS binary or source library is distributed.
 Numerical examples were calculated using pygfunction 2.3.1 and FiPy 4.0.3 /
 SciPy. Independently installed software retains its own licence terms.
+
+J1 adds France, England, Netherlands and Denmark. Guidance is general, not a permission or compliance decision. Source dates and responsible authorities are shown; local conditions and independent legal-language review remain outstanding.

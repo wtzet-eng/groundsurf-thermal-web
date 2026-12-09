@@ -51,7 +51,7 @@
   function fieldControl(k) {
     const f=DeepFields[k],record=project.fields[k],wrap=el('div',undefined,'deep-field');
     const l=el('label',label(k)+(f.unit?' ('+f.unit+')':'')), input=el(f.options?'select':'input');input.id='deep-'+k;
-    if(f.options){option(input,'',t('unknown'));for(const o of f.options)option(input,o);}
+    if(f.options){option(input,'',t('unknown'));for(const o of f.options)option(input,o,k==='country'?JurisdictionUI.name(o,language()):undefined);}
     else if(f.unit){input.type='number';input.step='any';if(f.min!==null)input.min=f.min;if(f.max!==null)input.max=f.max;}
     else input.maxLength=1200;
     input.value=record?.value??'';input.placeholder=t('unknown');l.append(input);wrap.append(l);
@@ -76,8 +76,8 @@
     srcLabel.append(source);more.append(origin,srcLabel);wrap.append(more);
     function status(){summary.textContent=t(origin.value);summary.dataset.origin=origin.value;}
     status();
-    input.oninput=()=>{dirty=true;origin.value=input.value===''?'unknown':'assumed';source.value='';status();};
-    origin.onchange=()=>{dirty=true;if(origin.value==='unknown'){input.value='';source.value='';}status();};
+    input.oninput=()=>{dirty=true;origin.value=input.value===''?'unknown':'assumed';source.value='';status();if(k==='country'){const old=page.querySelector('[data-jurisdiction-guide]');if(old)guidance(old.parentElement,input.value,old);}};
+    origin.onchange=()=>{dirty=true;if(origin.value==='unknown'){input.value='';source.value='';}status();if(k==='country'){const old=page.querySelector('[data-jurisdiction-guide]');if(old)guidance(old.parentElement,input.value,old);}};
     source.oninput=()=>dirty=true;inputRecords.set(k,{input,origin,source,units});return wrap;
   }
   function save() {
@@ -86,13 +86,13 @@
     const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));
     const a=el('a');a.href=url;a.download='groundsurf-open-loop.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);dirty=false;
   }
-  function guidance(parent) {
-    const d=details('guidance'),country=project.fields.country?.value;
-    const entries={
-      PL:[['Gov.pl · PGiG','https://www.gov.pl/web/kontaktoze/poszukiwanie-i-rozpoznawanie-wod-termalnych4'],
-          ['PIG-PIB · geotermia','https://www.pgi.gov.pl/images/wody-mineralne/pliki/poradnik_racjonalnego_gospodarowania_zasobami_geotermalnymi.pdf']],
-      DE:[['BBergG','https://www.gesetze-im-internet.de/bbergg/'],['WHG','https://www.gesetze-im-internet.de/whg_2009/'],['UVP-V Bergbau','https://www.gesetze-im-internet.de/uvpbergbv/']]};
-    d.append(el('p',t('safeguards')));for(const [title,url] of entries[country]??[])link(d,title,url);parent.append(d);
+  function guidance(parent,country=project.fields.country?.value,previous=null) {
+    const d=details('guidance');d.dataset.jurisdictionGuide='true';if(previous)d.open=previous.open;
+    d.append(el('p',t('safeguards')));
+    const code=Rules.known(country)?country:'INT';
+    JurisdictionUI.render(d,Rules.advisory(code,'deep'),language());
+    const shallow=el('details');shallow.append(el('summary',JurisdictionUI.text('shallow',language())));
+    JurisdictionUI.render(shallow,Rules.advisory(code,'shallow-open'),language());d.append(shallow);if(previous)previous.replaceWith(d);else parent.append(d);
   }
   function geometry(parent,v) {
     const dist=DeepModel.distance(v),box=el('div',undefined,'deep-geometry');

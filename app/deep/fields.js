@@ -6,7 +6,7 @@ const DeepFields = (() => {
     groups[id] = {group, label: label.split('|'), unit, min, max, options};
   }
   field('site','name','Investigation|Untersuchung|Badanie');
-  field('site','country','Jurisdiction|Land|Jurysdykcja','','','',['PL','DE','INT']);
+  field('site','country','Jurisdiction|Land|Jurysdykcja','','','',(typeof module!=='undefined'?require('../profiles'):globalThis.Rules).codes);
   field('site','crs','Metric plan CRS or local frame|Metrisches Plan-KBS oder lokales System|Metryczny układ współrzędnych');
   field('site','frame','Coordinate type|Koordinatentyp|Typ współrzędnych','','','',['metric','other']);
   field('site','datum','Vertical reference (depth positive down)|Höhenbezug (Tiefe positiv abwärts)|Odniesienie pionowe (głębokość rośnie w dół)');

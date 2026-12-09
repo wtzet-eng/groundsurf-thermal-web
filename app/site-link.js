@@ -1,7 +1,7 @@
 'use strict';
 (function(root){
 function validate(p){
- if(!p||Object.keys(p).sort().join(',')!=='crs,geometry,id,jurisdiction,name,schema'||p.schema!=='groundsurf.thermal.site.v1'||p.crs!=='EPSG:4326'||typeof p.id!=='string'||! /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(p.id)||typeof p.name!=='string'||!p.name.trim()||p.name.length>200||/[\x00-\x1f]/.test(p.name)||!['INT','DE','PL'].includes(p.jurisdiction))throw Error('site contract');
+ if(!p||Object.keys(p).sort().join(',')!=='crs,geometry,id,jurisdiction,name,schema'||p.schema!=='groundsurf.thermal.site.v1'||p.crs!=='EPSG:4326'||typeof p.id!=='string'||! /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(p.id)||typeof p.name!=='string'||!p.name.trim()||p.name.length>200||/[\x00-\x1f]/.test(p.name)||!(typeof module!=='undefined'?require('./profiles'):root.Rules).known(p.jurisdiction))throw Error('site contract');
  const g=p.geometry;if(!g||Object.keys(g).sort().join(',')!=='coordinates,type')throw Error('geometry');
  const point=v=>{if(!Array.isArray(v)||v.length!==2||!v.every(Number.isFinite)||Math.abs(v[0])>180||Math.abs(v[1])>90)throw Error('coordinates');};
  if(g.type==='Point')point(g.coordinates);
